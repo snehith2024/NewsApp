@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">NewsApp</string>
+    <string name="error_fetching_news">Failed to fetch news. Please try again.</string>
+    <string name="no_news_available">No news articles available at the moment.</string>
+    <string name="article_image_description">Image for the news article</string>
+    <string name="news_thumbnail">News thumbnail</string>
+    <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
+</resources>
